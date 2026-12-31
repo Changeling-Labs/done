@@ -3,10 +3,11 @@
 // Two jobs: keep the shell available on bad table wifi, and receive the Web
 // Push that says everyone has taken their turn.
 
-const CACHE = 'done-v3';
+const CACHE = 'done-v4';
 const ASSETS = [
   './',
   './index.html',
+  './about.html',
   './css/app.css',
   './js/app.js',
   './js/config.js',

@@ -11,9 +11,11 @@ Open it at the table. Every player taps **I’m done** when their turn is over. 
 - **Web Push fallback.** The last player’s app notifies everyone else’s phones, even if the app is closed.
 - **Installable PWA.** Cache-first shell, light and dark, WCAG AA.
 
-Status: **v0.1.2** — built, unit-tested, and verified end-to-end against the
+Status: **v0.1.3** — built, unit-tested, and verified end-to-end against the
 live backend. Live at https://changelinglabs.com/done/ (GitHub Pages from `main`)
 and listed on the [Changeling Labs hub](https://changelinglabs.com/) as an Active app.
+
+**v0.1.3 adds:** an About page — [changelinglabs.com/done/about.html](https://changelinglabs.com/done/about.html) — linked from the landing fineprint and the room footer.
 
 **v0.1.2 adds:** a footer link back to the [Changeling Labs hub](https://changelinglabs.com/) (on the landing screen and in the room footer), and cookieless, aggregate pageview analytics (GoatCounter, loaded on the production domain only).
 

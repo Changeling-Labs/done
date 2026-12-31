@@ -855,6 +855,7 @@ function landingHtml() {
         <button class="link" data-action="show-help">Alerts &amp; install</button>
       </span>
       <span class="fineprint-links">
+        <a class="link" href="about.html">About</a>
         <a class="link" href="https://changelinglabs.com/">More free, local-first apps from Changeling Labs</a>
       </span>
       <span class="version">v${esc(APP_VERSION)}</span>
@@ -975,6 +976,7 @@ function roomHtml() {
         <button class="link" data-action="leave">Leave</button>
       </div>
       <div class="outro-links">
+        <a class="link" href="about.html">About</a>
         <a class="link" href="https://changelinglabs.com/">More free, local-first apps from Changeling Labs</a>
       </div>
       <span class="version">${APP_NAME} v${esc(APP_VERSION)}</span>

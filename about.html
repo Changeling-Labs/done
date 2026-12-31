@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Done — a board-game turn tracker for game night</title>
+  <meta name="description" content="Everyone taps I'm done when their turn ends. When the last player taps, every phone chimes and the next round starts on its own. One code, no accounts.">
+  <meta name="theme-color" content="#F5F1E6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11150F" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://changelinglabs.com/done/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Done — a board-game turn tracker for game night">
+  <meta property="og:description" content="Everyone taps I'm done when their turn ends. When the last player taps, every phone chimes and the next round starts on its own. One code, no accounts.">
+  <meta property="og:url" content="https://changelinglabs.com/done/about.html">
+  <meta property="og:image" content="https://changelinglabs.com/icons/lockup.png">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="stylesheet" href="./css/app.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Done",
+    "url": "https://changelinglabs.com/done/",
+    "description": "A turn tracker for board game night. Everyone taps done when their turn is over; when the last player taps, every phone chimes and the next round starts on its own.",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "Web (installable PWA)",
+    "isAccessibleForFree": true,
+    "license": "https://opensource.org/license/mit",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "Changeling Labs", "url": "https://changelinglabs.com/" }
+  }
+  </script>
+  <style>
+    body { padding: 0 0 40px; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+    .site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0 6px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 46px; height: 46px; border-radius: 13px; box-shadow: var(--shadow-sm); }
+    .brand-name { font-size: 1.35rem; font-weight: 750; letter-spacing: -0.02em; }
+    .hdr-cta {
+      display: inline-flex; align-items: center; padding: 10px 16px; border-radius: var(--radius-sm);
+      border: 1.5px solid var(--line-strong); color: var(--ink); text-decoration: none;
+      font-size: 0.9rem; font-weight: 700; background: var(--card);
+    }
+    .hdr-cta:hover { border-color: var(--accent); }
+
+    .landing-hero { padding: 40px 0 4px; }
+    .landing-eyebrow { margin: 0; color: var(--accent); font-size: 0.76rem; font-weight: 750; letter-spacing: 0.14em; text-transform: uppercase; }
+    .landing-hero h1 { font-size: clamp(2.3rem, 7.5vw, 3.6rem); letter-spacing: -0.03em; line-height: 1.02; margin: 14px 0 16px; max-width: 16ch; }
+    .lede { font-size: clamp(1.05rem, 2.4vw, 1.22rem); color: var(--ink-soft); max-width: 44rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 12px; }
+    a.btn { text-decoration: none; }
+    .landing-fineprint { margin: 0; color: var(--muted); font-size: 0.88rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 22px 0 0; padding: 0; }
+    .chips li {
+      padding: 6px 13px; border-radius: 999px; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink-soft); font-size: 0.82rem; white-space: nowrap;
+    }
+
+    .about-section { padding-top: 46px; }
+    .about-section h2 { font-size: clamp(1.45rem, 3.8vw, 1.95rem); font-weight: 750; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 8px; }
+    .rule { width: 42px; height: 3px; background: var(--accent); border-radius: 2px; margin: 0 0 18px; }
+    .about-section p { margin: 0 0 12px; color: var(--ink-soft); }
+    ol.landing-steps { list-style: none; counter-reset: step; display: grid; gap: 18px; margin: 16px 0 0; padding: 0; }
+    ol.landing-steps li { position: relative; padding-left: 48px; }
+    ol.landing-steps li::before {
+      counter-increment: step; content: counter(step);
+      position: absolute; left: 0; top: 1px; width: 32px; height: 32px; border-radius: 50%;
+      background: var(--accent-deep); color: #f7fff9;
+      font-weight: 750; font-size: 0.92rem; display: grid; place-items: center;
+    }
+    @media (prefers-color-scheme: dark) {
+      ol.landing-steps li::before { background: var(--accent); color: var(--paper); }
+    }
+    ol.landing-steps h3 { margin: 0 0 4px; font-size: 1.04rem; font-weight: 750; }
+    ol.landing-steps p { margin: 0; }
+    ul.plain { margin: 14px 0 0; padding-left: 1.15em; display: grid; gap: 9px; color: var(--ink-soft); }
+    ul.plain strong { color: var(--ink); }
+    details {
+      border: 1px solid var(--line); border-radius: var(--radius-sm);
+      background: var(--card); padding: 0 16px; margin-bottom: 10px; box-shadow: var(--shadow-sm);
+    }
+    summary { cursor: pointer; padding: 14px 0; font-weight: 700; }
+    details[open] summary { padding-bottom: 6px; }
+    details p { margin: 0 0 14px; font-size: 0.95rem; }
+    .cta-box {
+      border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 26px 24px;
+      background: linear-gradient(180deg, var(--card), var(--paper-deep)); box-shadow: var(--shadow);
+    }
+    .cta-box h2 { margin: 0 0 6px; font-size: clamp(1.4rem, 3.6vw, 1.85rem); font-weight: 750; letter-spacing: -0.02em; }
+    .cta-box .cta-row { margin: 12px 0 0; }
+    footer { border-top: 1px solid var(--line); margin-top: 52px; padding: 20px 0 10px; color: var(--muted); font-size: 0.86rem; }
+    footer p { margin: 0 0 6px; }
+    footer a { color: var(--accent); }
+    @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Done — open the app">
+        <img src="./icons/icon-192.png" alt="" width="46" height="46">
+        <span class="brand-name">Done</span>
+      </a>
+      <a class="hdr-cta" href="./">Open Done</a>
+    </header>
+
+    <main>
+      <section class="landing-hero" aria-labelledby="hero-title">
+        <p class="landing-eyebrow">Free · No accounts · Installable PWA</p>
+        <h1 id="hero-title">Everyone's turn, at a glance.</h1>
+        <p class="lede">Done is a turn tracker for board game night. Every player taps I'm done when their turn is over; when the last player taps, every phone chimes and the room rolls on to the next round.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./">Open Done</a>
+          <a class="btn btn-ghost" href="https://github.com/Changeling-Labs/done" rel="noopener noreferrer">See the code on GitHub</a>
+        </div>
+        <p class="landing-fineprint">Works on any phone · Install from your browser · No accounts, no passwords</p>
+        <ul class="chips" aria-label="Done at a glance">
+          <li>Free</li>
+          <li>No accounts</li>
+          <li>One six-character code</li>
+          <li>Auto-advancing rounds</li>
+          <li>A real chime on every phone</li>
+        </ul>
+      </section>
+
+      <section class="about-section" aria-labelledby="problem-title">
+        <h2 id="problem-title">The table problem</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <p>Whose turn is it? Did everyone go? Is the round over yet? Done takes that whole conversation off the table. Open a room, share the code, and let the phones keep track.</p>
+      </section>
+
+      <section class="about-section" aria-labelledby="how-title">
+        <h2 id="how-title">How a round works</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <ol class="landing-steps">
+          <li>
+            <h3>Open a room</h3>
+            <p>One player starts a room and shares the six-character code or the invite link. Everyone joins — no accounts, no passwords.</p>
+          </li>
+          <li>
+            <h3>Everyone taps I'm done</h3>
+            <p>A big button, a green row in the table list, nothing to interpret. Your turn, your tap.</p>
+          </li>
+          <li>
+            <h3>The last tap starts the next round</h3>
+            <p>When the last player taps, the round completes and resets itself in one transaction — and every phone chimes. No double-advancing, no reset button.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="about-section" aria-labelledby="inside-title">
+        <h2 id="inside-title">What's inside</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <ul class="plain">
+          <li><strong>One tap per turn</strong> — a big button, a green row in the table list, nothing to interpret.</li>
+          <li><strong>Auto-advancing rounds</strong> — completes and resets in one transaction, so two people tapping at once cannot double-advance it.</li>
+          <li><strong>A real chime on every phone</strong> — synthesised with Web Audio, so no audio file. Tap the speaker in the header to mute it; the choice is remembered.</li>
+          <li><strong>Web Push fallback</strong> — the last player's app notifies everyone else's phones, even if the app is closed.</li>
+          <li><strong>Live updates</strong> — Supabase Realtime, with a 30-second poll as insurance.</li>
+          <li><strong>Alerts &amp; install help</strong> — browser-specific steps (iPhone Home Screen, macOS Dock, Chrome, Edge), plus a real install button in Chrome.</li>
+          <li><strong>Installable PWA</strong> — cache-first shell, light and dark, WCAG AA.</li>
+        </ul>
+      </section>
+
+      <section class="about-section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Questions</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <details>
+          <summary>Is Done free?</summary>
+          <p>Yes — free to use, MIT-licensed, with the source on GitHub.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>No. Every device gets an invisible anonymous session; players join with a code. No emails, no passwords.</p>
+        </details>
+        <details>
+          <summary>Can I mute the chime?</summary>
+          <p>Yes — the speaker button in the header mutes it, and the choice is remembered on that phone.</p>
+        </details>
+        <details>
+          <summary>What if two players tap at the same time?</summary>
+          <p>The round is completed and reset in one transaction, so two taps can't double-advance it.</p>
+        </details>
+        <details>
+          <summary>Do I hear a chime if the app is closed?</summary>
+          <p>The last tapper's app sends a Web Push to everyone else's devices. Turn alerts on so a pocketed phone hears about the next round.</p>
+        </details>
+        <details>
+          <summary>Which phones does it work on?</summary>
+          <p>Any modern phone or computer with a browser. Install it to your home screen (iPhone: Share → Add to Home Screen; Chrome: the install prompt) and it opens like an app.</p>
+        </details>
+        <details>
+          <summary>Is it private?</summary>
+          <p>You only see rooms you belong to and can only edit your own row. See the privacy policy.</p>
+        </details>
+      </section>
+
+      <section class="about-section" aria-labelledby="cta-title">
+        <div class="cta-box">
+          <h2 id="cta-title">Open Done — free, no accounts, one code.</h2>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="./">Open Done</a>
+            <a class="btn btn-ghost" href="https://github.com/Changeling-Labs/done" rel="noopener noreferrer">Read the source</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p><a href="https://changelinglabs.com/">More free, local-first apps from Changeling Labs</a></p>
+      <p><a href="https://changelinglabs.com/privacy.html">Privacy Policy</a> · <a href="./">Open Done</a></p>
+    </footer>
+  </div>
+
+  <script>
+    // Cookieless, aggregate analytics on the production domain only.
+    (function () {
+      var host = location.hostname;
+      if (host !== 'changelinglabs.com' && host !== 'www.changelinglabs.com') return;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://gc.zgo.at/count.js';
+      s.setAttribute('data-goatcounter', 'https://changelinglabs.goatcounter.com/count');
+      s.setAttribute('data-goatcounter-settings', '{"allow_local":false}');
+      document.head.appendChild(s);
+    })();
+  </script>
+</body>
+</html>
