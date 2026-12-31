@@ -45,5 +45,19 @@
 
   <script src="./js/vendor/supabase.js"></script>
   <script type="module" src="./js/app.js"></script>
+
+  <script>
+    // Cookieless, aggregate analytics on the production domain only.
+    (function () {
+      var host = location.hostname;
+      if (host !== 'changelinglabs.com' && host !== 'www.changelinglabs.com') return;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://gc.zgo.at/count.js';
+      s.setAttribute('data-goatcounter', 'https://changelinglabs.goatcounter.com/count');
+      s.setAttribute('data-goatcounter-settings', '{"allow_local":false}');
+      document.head.appendChild(s);
+    })();
+  </script>
 </body>
 </html>
